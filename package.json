@@ -14,9 +14,9 @@
   "description": "",
   "dependencies": {
     "bcrypt": "^5.1.1",
-    "body-parser": "^1.20.3",
+    "body-parser": "^1.20.4",
     "dotenv": "^16.4.7",
-    "express": "^4.21.1",
+    "express": "^4.22.1",
     "log-update": "^6.1.0",
     "mongodb": "^6.11.0",
     "nodemailer": "^6.9.16",
